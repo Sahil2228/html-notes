@@ -1,0 +1,115 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="800"
+     height="180"
+     viewBox="0 0 800 180">
+
+  <defs>
+    <!-- HTML Unique Gradient -->
+    <linearGradient id="htmlGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff7b00">
+        <animate attributeName="stop-color"
+                 values="#ff7b00;#ff1744;#a855f7;#ff7b00"
+                 dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" stop-color="#ff1744">
+        <animate attributeName="stop-color"
+                 values="#ff1744;#a855f7;#ff7b00;#ff1744"
+                 dur="6s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" stop-color="#a855f7">
+        <animate attributeName="stop-color"
+                 values="#a855f7;#ff7b00;#ff1744;#a855f7"
+                 dur="6s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+
+    <filter id="htmlGlow">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="180" rx="14" fill="#0d1117"/>
+
+  <!-- Animated Border Glow -->
+  <rect x="3" y="3" width="794" height="174" rx="12"
+        fill="none"
+        stroke="url(#htmlGradient)"
+        stroke-width="2.5"
+        filter="url(#htmlGlow)"
+        stroke-dasharray="120 40">
+    <animate attributeName="stroke-dashoffset"
+             from="0" to="-320"
+             dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Center Pulsing Ring -->
+  <circle cx="400" cy="90" r="52"
+          fill="none"
+          stroke="url(#htmlGradient)"
+          stroke-width="2"
+          opacity="0.7">
+    <animate attributeName="r"
+             values="45;58;45"
+             dur="3s"
+             repeatCount="indefinite"/>
+    <animate attributeName="opacity"
+             values="0.3;0.9;0.3"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Inner Ring -->
+  <circle cx="400" cy="90" r="40"
+          fill="none"
+          stroke="url(#htmlGradient)"
+          stroke-width="1"
+          opacity="0.4">
+    <animate attributeName="r"
+             values="38;43;38"
+             dur="3s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Main Heading -->
+  <text x="400" y="88"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="43"
+        font-weight="800"
+        letter-spacing="5"
+        fill="url(#htmlGradient)"
+        filter="url(#htmlGlow)">
+    HTML NOTES
+  </text>
+
+  <!-- Subtitle -->
+  <text x="400" y="119"
+        text-anchor="middle"
+        font-family="Segoe UI, Arial, sans-serif"
+        font-size="12"
+        letter-spacing="4"
+        fill="#c9d1d9">
+    QSPIDERS  •  STUDY  •  LEARN  •  GROW
+  </text>
+
+  <!-- Decorative Dots -->
+  <circle cx="95" cy="90" r="3" fill="#ff7b00">
+    <animate attributeName="opacity"
+             values="0.3;1;0.3"
+             dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle cx="705" cy="90" r="3" fill="#a855f7">
+    <animate attributeName="opacity"
+             values="1;0.3;1"
+             dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+</svg>
