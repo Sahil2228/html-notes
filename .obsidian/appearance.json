@@ -1,0 +1,8 @@
+{
+  "showRibbon": false,
+  "cssTheme": "Things",
+  "enabledCssSnippets": [
+    "colored-headings",
+    "graph-styler-cyber"
+  ]
+}

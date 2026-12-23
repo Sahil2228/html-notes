@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "type": "graph",
+      "ctime": 1797001483857,
+      "title": "JavaScript Graph",
+      "options": {
+        "collapse-filter": false,
+        "search": "path:JAVASCRIPT  ",
+        "showTags": false,
+        "showAttachments": false,
+        "hideUnresolved": false,
+        "showOrphans": true,
+        "collapse-color-groups": true,
+        "colorGroups": [],
+        "collapse-display": true,
+        "showArrow": false,
+        "textFadeMultiplier": 0,
+        "nodeSizeMultiplier": 1,
+        "lineSizeMultiplier": 1,
+        "collapse-forces": true,
+        "centerStrength": 0.518713248970312,
+        "repelStrength": 10,
+        "linkStrength": 1,
+        "linkDistance": 250,
+        "scale": 1.0475230960966495,
+        "close": false
+      }
+    },
+    {
+      "type": "graph",
+      "ctime": 1797001540828,
+      "title": "SQL Graph",
+      "options": {
+        "collapse-filter": false,
+        "search": "path:\"SQL SYLLABUS\"  ",
+        "showTags": false,
+        "showAttachments": false,
+        "hideUnresolved": false,
+        "showOrphans": true,
+        "collapse-color-groups": true,
+        "colorGroups": [],
+        "collapse-display": true,
+        "showArrow": false,
+        "textFadeMultiplier": 0,
+        "nodeSizeMultiplier": 1,
+        "lineSizeMultiplier": 1,
+        "collapse-forces": true,
+        "centerStrength": 0.518713248970312,
+        "repelStrength": 10,
+        "linkStrength": 1,
+        "linkDistance": 250,
+        "scale": 1.0475230960966495,
+        "close": false
+      }
+    }
+  ]
+}

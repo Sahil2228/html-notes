@@ -1,0 +1,9 @@
+{
+	"id": "tree-graph-view",
+	"name": "Tree",
+	"version": "1.0.2",
+	"minAppVersion": "1.7.2",
+	"description": "Visualize your notes as a clean tree graph or forest. Resolve relationships using frontmatter, tags, outlinks, or backlinks, visually replicating nodes with multiple parents to prevent edges from crossing or tangling.",
+	"author": "studiogamma",
+	"isDesktopOnly": false
+}

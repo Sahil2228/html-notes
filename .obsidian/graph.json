@@ -1,0 +1,51 @@
+{
+  "collapse-filter": false,
+  "search": "",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": false,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "path:\"SQL SYLLABUS/DATA MANIPULATION LANGUAGE/DML STATEMENTS\"",
+      "color": {
+        "a": 1,
+        "rgb": 3800852
+      }
+    },
+    {
+      "query": "path:\"SQL SYLLABUS/TRANSACTION CONTROL LANGUAGE\"",
+      "color": {
+        "a": 1,
+        "rgb": 16722902
+      }
+    },
+    {
+      "query": "path:\"SQL SYLLABUS/SQL\"",
+      "color": {
+        "a": 1,
+        "rgb": 1503487
+      }
+    },
+    {
+      "query": "path:\"SQL SYLLABUS/DATABASES\"",
+      "color": {
+        "a": 1,
+        "rgb": 11032055
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -3,
+  "nodeSizeMultiplier": 0.965244472127063,
+  "lineSizeMultiplier": 1.38031765805045,
+  "collapse-forces": false,
+  "centerStrength": 0,
+  "repelStrength": 20,
+  "linkStrength": 1,
+  "linkDistance": 500,
+  "scale": 0.5298704987138863,
+  "close": false
+}
